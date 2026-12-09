@@ -153,7 +153,7 @@ const PLAYLIST = [
         cover: "https://i.scdn.co/image/ab67616d0000b27350ed3995761be8f0a2a52ae9",
         src: "songs/American Angel.mp3",
         isVideo: false,
-        requesterName: "<3 sayangggggggg",
+        requesterName: "<3 sayangggggggg"
     }	
 
 ];
