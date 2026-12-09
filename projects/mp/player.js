@@ -121,7 +121,40 @@ const PLAYLIST = [
         requesterHandle: "rickgriimes",
         requesterUrl: "https://github.com/rickgriimes"
     }
-	
+	,
+				  			   {
+        title: "Nobody Puts Baby In The Corner",
+        artist: "Fall Out Boy",
+        album: "From Under the Cork Tree",
+        cover: "https://i.scdn.co/image/ab67616d0000b27350ed3995761be8f0a2a52ae9",
+        src: "songs/Nobody Puts Baby In The Corner.mp3",
+        isVideo: false,
+        requesterName: "Flynn",
+        requesterHandle: "mydad-is-myhero",
+        requesterUrl: "github.com/mydad-is-myhero"
+    }
+	,
+					    {
+        title: "Kyu Kurarin (feat. Kafu)",
+        artist: "Iyowa",
+        album: "WATASHI NO HERITAGE",
+        cover: "https://static.wikia.nocookie.net/projectsekai/images/5/52/Kyuukurarin_Game_Cover.png/revision/latest?cb=20230703073744",
+        src: "songs/Kyu Kurarin.mp4",
+        isVideo: true,
+        requesterName: "MiaoStar",
+        requesterHandle: "Miao.Star",
+        requesterUrl: "https://characterhub.com/profile/Miao.Star"
+    }
+	,
+				  			   {
+        title: "American Angel",
+        artist: "George Michael",
+        album: "Patience",
+        cover: "https://i.scdn.co/image/ab67616d0000b27350ed3995761be8f0a2a52ae9",
+        src: "songs/American Angel.mp3",
+        isVideo: false,
+        requesterName: "<3 sayangggggggg",
+    }	
 
 ];
 
